@@ -1,4 +1,10 @@
 # Laravel Wrapped
+[![tests](https://github.com/jtargosz/laravel-wrapped/actions/workflows/tests.yml/badge.svg)](https://github.com/jtargosz/laravel-wrapped/actions/workflows/tests.yml)
+[![fresh skeletons](https://github.com/jtargosz/laravel-wrapped/actions/workflows/skeletons.yml/badge.svg)](https://github.com/jtargosz/laravel-wrapped/actions/workflows/skeletons.yml)
+[![Latest version](https://img.shields.io/packagist/v/jtargosz/laravel-wrapped)](https://packagist.org/packages/jtargosz/laravel-wrapped)
+[![Total downloads](https://img.shields.io/packagist/dt/jtargosz/laravel-wrapped)](https://packagist.org/packages/jtargosz/laravel-wrapped)
+[![PHP](https://img.shields.io/packagist/php-v/jtargosz/laravel-wrapped)](https://packagist.org/packages/jtargosz/laravel-wrapped)
+[![License](https://img.shields.io/packagist/l/jtargosz/laravel-wrapped)](LICENSE)
 
 Your Laravel project's year in review: commits, rhythm, AI pair programming, Laravel upgrades and a security recap (advisories patched, leaked secrets, SQL injection fixed, sensitive data and quantum readiness). A story in the browser, share cards, console output, Markdown and a fix list for AI agents.
 

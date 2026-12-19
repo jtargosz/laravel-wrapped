@@ -1,0 +1,30 @@
+name: fresh skeletons
+# Installs the package from this checkout into a fresh laravel/laravel app
+# and checks the command, the public JSON and the page.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  skeleton:
+    name: laravel/laravel ${{ matrix.laravel }} on PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { laravel: "10", php: "8.1", service: php81 }
+          - { laravel: "13", php: "8.6", service: php86 }
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build the test image
+        run: docker compose build ${{ matrix.service }}
+      - name: Create skeleton, install package, check the page
+        run: docker compose run --rm -T ${{ matrix.service }} sh docker/fresh-install.sh ${{ matrix.laravel }}

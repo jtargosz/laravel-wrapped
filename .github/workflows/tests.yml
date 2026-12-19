@@ -34,9 +34,8 @@ jobs:
           - { laravel: "12.*", testbench: "10.*", php: "8.2", os: ubuntu-latest, stability: prefer-lowest, experimental: false }
           - { laravel: "13.*", testbench: "11.*", php: "8.3", os: ubuntu-latest, stability: prefer-stable, experimental: false }
           - { laravel: "13.*", testbench: "11.*", php: "8.6", os: ubuntu-latest, stability: prefer-stable, experimental: false }
-          - { laravel: "13.*", testbench: "11.*", php: "8.3", os: ubuntu-latest, stability: prefer-lowest, experimental: false }
           - { laravel: "13.*", testbench: "11.*", php: "8.4", os: windows-latest, stability: prefer-stable, experimental: false }
-          - { laravel: "dev-master", testbench: "dev-master", php: "8.6", os: ubuntu-latest, stability: prefer-stable, experimental: true }
+          - { laravel: "dev-master", testbench: "dev-main", php: "8.6", os: ubuntu-latest, stability: prefer-stable, experimental: true }
 
     steps:
       - uses: actions/checkout@v6

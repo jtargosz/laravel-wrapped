@@ -281,7 +281,7 @@ final class StoryBuilderTest extends TestCase
             file_put_contents($expected, $console);
         }
 
-        $this->assertSame(file_get_contents($expected), $console);
+        $this->assertSame(str_replace("\r\n", "\n", file_get_contents($expected)), str_replace("\r\n", "\n", $console));
     }
 
     public function test_ascii_console_has_no_unicode_symbols(): void

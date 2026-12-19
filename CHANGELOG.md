@@ -4,6 +4,17 @@ All notable changes to this package are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-19
+
+### Added
+
+- A demo GIF in the README and share cards of four open-source Laravel apps.
+- Badges for the tests, fresh skeletons, Packagist version, downloads, PHP version and license.
+
+### Fixed
+
+- The console snapshot test on Windows, where PHP writes CRLF line endings.
+
 ## [0.1.0] - 2026-12-18
 
 The first release.
@@ -20,5 +31,6 @@ The first release.
 - Laravel Boost guideline and the `laravel-wrapped` skill.
 - `--demo`: the year of a fictional clinic, without Git, database or network.
 
-[Unreleased]: https://github.com/jtargosz/laravel-wrapped/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/jtargosz/laravel-wrapped/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/jtargosz/laravel-wrapped/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/jtargosz/laravel-wrapped/releases/tag/v0.1.0
