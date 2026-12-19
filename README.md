@@ -2,7 +2,7 @@
 
 Your Laravel project's year in review: commits, rhythm, AI pair programming, Laravel upgrades and a security recap (advisories patched, leaked secrets, SQL injection fixed, sensitive data and quantum readiness). A story in the browser, share cards, console output, Markdown and a fix list for AI agents.
 
-<!-- The demo GIF and cards are added before the release. -->
+<p align="center"><img src="docs/images/demo.gif" alt="The Laravel Wrapped story of Acme Health, a fictional clinic: commits, Laravel 13, patched vulnerabilities, no secrets in Git, code risks fixed, quantum readiness and badges" width="720"></p>
 
 Everything is read from your own machine: the Git history, the lock files, the code and, read-only, row counts of your database. No account, no SaaS, no API key.
 
