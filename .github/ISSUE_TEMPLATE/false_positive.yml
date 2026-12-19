@@ -1,0 +1,34 @@
+name: False positive
+description: A secret, code risk, sensitive field or crypto finding that is wrong.
+labels: [false-positive]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste the secret itself or data from your database.** Describe the shape instead, for example "a 40-character test token in tests/fixtures" or "a column named `iban_country`".
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of finding
+      options:
+        - Secret
+        - Code risk (SQL injection, mass assignment, XSS, ...)
+        - Sensitive field
+        - Cryptography
+        - Advisory or support date
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: rule
+    attributes:
+      label: Rule, check or category
+      placeholder: "sql-injection-raw, stripe-live-key, health, ..."
+  - type: textarea
+    id: code
+    attributes:
+      label: The code or name that was flagged
+      description: A small example with made-up values, and why it is safe.
+      render: php
+    validations:
+      required: true

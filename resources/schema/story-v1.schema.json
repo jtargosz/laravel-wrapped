@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/jtargosz/laravel-wrapped/blob/main/resources/schema/story-v1.schema.json",
+  "title": "Laravel Wrapped story",
+  "type": "object",
+  "required": ["schemaVersion", "public", "meta", "slides", "badges"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "public": { "type": "boolean" },
+    "meta": {
+      "type": "object",
+      "required": ["project", "period", "hidden"],
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "project": { "type": "string" },
+        "period": {
+          "type": "object",
+          "required": ["from", "to", "key", "label"],
+          "properties": {
+            "from": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+            "to": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+            "year": { "type": ["integer", "null"] },
+            "key": { "type": "string" },
+            "label": { "type": "string" }
+          }
+        },
+        "generatedAt": { "type": ["string", "null"] },
+        "tool": { "type": ["object", "null"] },
+        "hidden": { "type": "array", "items": { "enum": ["name", "people", "files", "numbers"] } }
+      }
+    },
+    "slides": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/slide" }
+    },
+    "badges": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "text", "value"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "text": { "type": "string" },
+          "value": { "type": "number" }
+        }
+      }
+    },
+    "notes": { "type": "array" },
+    "sections": { "type": "object" }
+  },
+  "if": { "properties": { "public": { "const": true } } },
+  "then": {
+    "properties": {
+      "slides": { "items": { "properties": { "visibility": { "const": "public" } } } }
+    },
+    "not": {
+      "anyOf": [{ "required": ["notes"] }, { "required": ["sections"] }]
+    }
+  },
+  "$defs": {
+    "slide": {
+      "type": "object",
+      "required": ["id", "layout", "visibility", "title", "lines", "values"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+        "layout": { "enum": ["intro", "big-number", "heatmap", "list", "badges", "outro"] },
+        "visibility": { "enum": ["public", "private"] },
+        "title": { "type": "string" },
+        "headline": { "type": ["string", "null"] },
+        "lines": { "type": "array", "items": { "type": "string" } },
+        "values": { "type": ["object", "array"] }
+      }
+    }
+  }
+}

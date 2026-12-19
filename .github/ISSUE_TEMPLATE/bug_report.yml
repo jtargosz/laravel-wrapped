@@ -1,0 +1,29 @@
+name: Bug report
+description: Something does not work or shows a wrong number.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not paste keys, tokens, database values or private findings. For a security problem in this package, use **Security > Report a vulnerability** instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran, what you expected and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: The error or the slide text. `--public` output is safe to share.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Laravel Wrapped, Laravel, PHP and the operating system.
+      placeholder: "0.1.0, Laravel 13.5, PHP 8.4, Ubuntu 24.04"
+    validations:
+      required: true

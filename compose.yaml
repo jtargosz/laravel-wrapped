@@ -1,0 +1,63 @@
+# Local test containers. Each PHP version keeps its own vendor/ in a volume,
+# so the lowest and the newest dependency sets never overwrite each other.
+#
+#   docker compose run --rm -T php86 sh docker/check.sh full
+#   docker compose run --rm -T php81 sh docker/check.sh
+#   docker compose up -d --wait mysql pgsql
+#   docker compose run --rm -T php86 sh docker/check.sh db
+services:
+  php81:
+    build:
+      context: docker
+      args:
+        PHP_VERSION: "8.1"
+    volumes:
+      - .:/app
+      - vendor81:/app/vendor
+      - composer-cache:/root/.composer/cache
+  php86:
+    build:
+      context: docker
+      args:
+        PHP_VERSION: "8.6"
+    # Published only with `docker compose run --service-ports`, for the sandbox app:
+    #   docker compose run --rm -T --service-ports php86 php /sandbox/l13/artisan serve --host=0.0.0.0 --port=8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+      - vendor86:/app/vendor
+      - composer-cache:/root/.composer/cache
+      - ../sandbox:/sandbox
+      # Loading thousands of vendor files through the Windows mount makes
+      # every request take 10 s; the sandbox's vendor/ lives in a volume.
+      - sandbox-l13-vendor:/sandbox/l13/vendor
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: wrapped
+      MYSQL_USER: wrapped
+      MYSQL_PASSWORD: wrapped
+      MYSQL_ROOT_PASSWORD: wrapped-root
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uwrapped", "-pwrapped"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  pgsql:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: wrapped
+      POSTGRES_USER: wrapped
+      POSTGRES_PASSWORD: wrapped
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "wrapped", "-d", "wrapped"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+volumes:
+  vendor81:
+  vendor86:
+  composer-cache:
+  sandbox-l13-vendor:

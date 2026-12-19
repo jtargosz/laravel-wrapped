@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-labelledby="w-title">
+<title id="w-title">What you built: 12 migrations · Acme Shop · 2026 so far</title>
+<defs>
+<style>@font-face{font-family:'Wrapped Inter';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,…) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Wrapped Inter';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,…) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Wrapped Inter';font-style:normal;font-weight:900;src:url(data:font/woff2;base64,…) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+text{font-family:'Wrapped Inter', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}</style>
+<linearGradient id="w-bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#2a1f5e"/><stop offset="0.55" stop-color="#12132a"/><stop offset="1" stop-color="#3b1420"/></linearGradient>
+<radialGradient id="w-glow-a" cx="0.9" cy="0.05" r="0.7"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.32"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+<radialGradient id="w-glow-b" cx="0.05" cy="1" r="0.75"><stop offset="0" stop-color="#ff6b4a" stop-opacity="0.22"/><stop offset="1" stop-color="#ff6b4a" stop-opacity="0"/></radialGradient>
+<linearGradient id="w-accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6b4a"/><stop offset="1" stop-color="#ffb36b"/></linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#w-bg)"/>
+<rect width="1080" height="1080" fill="url(#w-glow-a)"/>
+<rect width="1080" height="1080" fill="url(#w-glow-b)"/>
+<text x="80" y="102.4" font-size="28" xml:space="preserve"><tspan font-weight="700" fill="#f4f4f8">Acme Shop</tspan><tspan font-weight="400" fill="#a9abc4"> · 2026 so far</tspan></text>
+<rect x="80" y="978.02" width="23.8" height="23.8" rx="7.14" fill="url(#w-accent)"/>
+<text x="116.4" y="1000" font-size="28" font-weight="700" fill="#f4f4f8">Laravel Wrapped</text>
+<text x="1000" y="1000" font-size="28" font-weight="400" fill="#a9abc4" text-anchor="end">github.com/jtargosz/laravel-wrapped</text>
+<text x="80" y="352.97" font-size="38" font-weight="700" fill="#a9abc4" letter-spacing="1.9">WHAT YOU BUILT</text>
+<text x="80" y="420.73" font-size="44" font-weight="900" fill="url(#w-accent)">12</text>
+<text x="141.51" y="420.73" font-size="44" font-weight="700" fill="#f4f4f8">migrations</text>
+<text x="80" y="495.53" font-size="44" font-weight="900" fill="url(#w-accent)">5</text>
+<text x="121.62" y="495.53" font-size="44" font-weight="700" fill="#f4f4f8">models</text>
+<text x="80" y="570.33" font-size="44" font-weight="900" fill="url(#w-accent)">3</text>
+<text x="122.64" y="570.33" font-size="44" font-weight="700" fill="#f4f4f8">Livewire components</text>
+<text x="80" y="645.13" font-size="44" font-weight="900" fill="url(#w-accent)">4</text>
+<text x="124.09" y="645.13" font-size="44" font-weight="700" fill="#f4f4f8">Filament classes</text>
+<text x="80" y="719.93" font-size="44" font-weight="900" fill="url(#w-accent)">9</text>
+<text x="122.9" y="719.93" font-size="44" font-weight="700" fill="#f4f4f8">test files</text>
+</svg>

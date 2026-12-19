@@ -1,0 +1,20 @@
+name: Idea
+description: A slide, a check or an output you would like.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like
+      description: What it shows or does, and who it helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: visibility
+    attributes:
+      label: Should it be public?
+      description: Public facts go on cards and in Markdown; private ones only in the console, JSON and the agent report.
+      options:
+        - Public
+        - Private
+        - Not sure

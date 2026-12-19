@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="w-title">
+<title id="w-title">Commits: 220 commits on 151 days. · Acme Shop · 2026 so far</title>
+<defs>
+<style>@font-face{font-family:'Wrapped Inter';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,…) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Wrapped Inter';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,…) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Wrapped Inter';font-style:normal;font-weight:900;src:url(data:font/woff2;base64,…) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+text{font-family:'Wrapped Inter', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}</style>
+<linearGradient id="w-bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#2a1f5e"/><stop offset="0.55" stop-color="#12132a"/><stop offset="1" stop-color="#3b1420"/></linearGradient>
+<radialGradient id="w-glow-a" cx="0.9" cy="0.05" r="0.7"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.32"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+<radialGradient id="w-glow-b" cx="0.05" cy="1" r="0.75"><stop offset="0" stop-color="#ff6b4a" stop-opacity="0.22"/><stop offset="1" stop-color="#ff6b4a" stop-opacity="0"/></radialGradient>
+<linearGradient id="w-accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6b4a"/><stop offset="1" stop-color="#ffb36b"/></linearGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#w-bg)"/>
+<rect width="1080" height="1920" fill="url(#w-glow-a)"/>
+<rect width="1080" height="1920" fill="url(#w-glow-b)"/>
+<text x="96" y="121.6" font-size="32" xml:space="preserve"><tspan font-weight="700" fill="#f4f4f8">Acme Shop</tspan><tspan font-weight="400" fill="#a9abc4"> · 2026 so far</tspan></text>
+<rect x="96" y="1754.08" width="27.2" height="27.2" rx="8.16" fill="url(#w-accent)"/>
+<text x="137.6" y="1779.2" font-size="32" font-weight="700" fill="#f4f4f8">Laravel Wrapped</text>
+<text x="96" y="1824" font-size="32" font-weight="400" fill="#a9abc4">github.com/jtargosz/laravel-wrapped</text>
+<text x="96" y="571.68" font-size="44" font-weight="700" fill="#a9abc4" letter-spacing="2.2">COMMITS</text>
+<text x="96" y="923.84" font-size="400" font-weight="900" fill="url(#w-accent)" letter-spacing="-8">220</text>
+<text x="96" y="1097.92" font-size="48" font-weight="400" fill="#f4f4f8">220 commits on 151 days.</text>
+<text x="96" y="1179.52" font-size="48" font-weight="400" fill="#f4f4f8">3 people committed.</text>
+<text x="96" y="1261.12" font-size="48" font-weight="400" fill="#f4f4f8">March 2026 was the busiest month.</text>
+</svg>

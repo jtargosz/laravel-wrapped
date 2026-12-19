@@ -1,0 +1,1324 @@
+{
+    "schemaVersion": 1,
+    "key": "demo-2026",
+    "fingerprint": "demo",
+    "meta": {
+        "project": "Acme Health",
+        "period": {
+            "from": "2026-01-01",
+            "to": "2026-12-31",
+            "year": 2026,
+            "key": "2026",
+            "label": "2026"
+        },
+        "repository": {
+            "state": "ready",
+            "root": "/demo/acme-health",
+            "prefix": "",
+            "head": "3fcbd0b05f4e219823ddc408d4692d3c4b0060ac",
+            "branch": "main",
+            "shallow": false
+        },
+        "external": false,
+        "offline": true,
+        "demo": true,
+        "generatedAt": "2026-12-18T09:00:00+00:00",
+        "tool": {
+            "name": "jtargosz/laravel-wrapped",
+            "version": "demo"
+        },
+        "laravel": "13.5.2",
+        "php": "8.4.14"
+    },
+    "notes": [],
+    "sections": {
+        "activity": {
+            "id": "activity",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "commits": 809,
+                "allCommits": 850,
+                "activeDays": 214,
+                "people": 4,
+                "peopleList": [
+                    {
+                        "name": "Maya Chen",
+                        "commits": 341,
+                        "lines": 48210
+                    },
+                    {
+                        "name": "Tom Novak",
+                        "commits": 228,
+                        "lines": 37120
+                    },
+                    {
+                        "name": "Priya Raman",
+                        "commits": 170,
+                        "lines": 29800
+                    },
+                    {
+                        "name": "Leo Garcia",
+                        "commits": 70,
+                        "lines": 13020
+                    }
+                ],
+                "lines": {
+                    "added": 96412,
+                    "deleted": 31738
+                },
+                "months": {
+                    "2026-01": 57,
+                    "2026-02": 49,
+                    "2026-03": 105,
+                    "2026-04": 73,
+                    "2026-05": 65,
+                    "2026-06": 73,
+                    "2026-07": 57,
+                    "2026-08": 40,
+                    "2026-09": 73,
+                    "2026-10": 81,
+                    "2026-11": 73,
+                    "2026-12": 63
+                },
+                "busiestMonth": {
+                    "month": "2026-03",
+                    "commits": 105
+                },
+                "busiestDay": {
+                    "date": "2026-03-24",
+                    "commits": 23
+                },
+                "heatmap": [
+                    [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        7,
+                        14,
+                        16,
+                        15,
+                        7,
+                        12,
+                        17,
+                        16,
+                        14,
+                        12,
+                        6,
+                        3,
+                        2,
+                        3,
+                        4,
+                        2
+                    ],
+                    [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        2,
+                        9,
+                        18,
+                        20,
+                        19,
+                        9,
+                        14,
+                        21,
+                        20,
+                        18,
+                        14,
+                        7,
+                        4,
+                        3,
+                        4,
+                        5,
+                        2
+                    ],
+                    [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        2,
+                        8,
+                        16,
+                        17,
+                        17,
+                        8,
+                        13,
+                        18,
+                        17,
+                        16,
+                        13,
+                        6,
+                        3,
+                        2,
+                        3,
+                        4,
+                        2
+                    ],
+                    [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        7,
+                        14,
+                        16,
+                        15,
+                        7,
+                        12,
+                        17,
+                        16,
+                        14,
+                        12,
+                        6,
+                        3,
+                        2,
+                        3,
+                        4,
+                        2
+                    ],
+                    [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        6,
+                        12,
+                        13,
+                        12,
+                        6,
+                        9,
+                        13,
+                        13,
+                        12,
+                        9,
+                        5,
+                        2,
+                        2,
+                        2,
+                        3,
+                        1
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        2,
+                        2,
+                        2,
+                        1,
+                        1,
+                        2,
+                        2,
+                        2,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "busiestHour": {
+                    "weekday": 2,
+                    "hour": 14,
+                    "commits": 21
+                },
+                "nights": 5,
+                "weekends": 27,
+                "streak": {
+                    "days": 19,
+                    "from": "2026-03-09",
+                    "to": "2026-03-27"
+                },
+                "longestBreak": {
+                    "days": 12,
+                    "from": "2026-08-03",
+                    "to": "2026-08-14"
+                },
+                "biggestCommit": {
+                    "sha": "fa66ebbc784ee3c9b420ffe36f58b5a13d1b435c",
+                    "subject": "Upgrade to Laravel 13",
+                    "date": "2026-03-24",
+                    "lines": 5840,
+                    "files": 212
+                },
+                "topFiles": [
+                    {
+                        "path": "app/Http/Controllers/AppointmentController.php",
+                        "commits": 74
+                    },
+                    {
+                        "path": "app/Models/Patient.php",
+                        "commits": 51
+                    }
+                ],
+                "ai": {
+                    "commits": 301,
+                    "share": 0.3721,
+                    "agents": {
+                        "Claude Code": 188,
+                        "Cursor": 79,
+                        "GitHub Copilot": 34
+                    }
+                },
+                "bots": {
+                    "commits": 96,
+                    "dependencyCommits": 90,
+                    "byName": {
+                        "Dependabot": 90,
+                        "GitHub Actions": 6
+                    }
+                },
+                "firstCommit": {
+                    "sha": "aa599d9052d28fd2f71e9b04c655b4f1d8c8c76d",
+                    "date": "2026-01-05"
+                },
+                "lastCommit": {
+                    "sha": "f438d63a3b3a44dde2594852d75c22af7669d8bc",
+                    "date": "2026-12-17"
+                },
+                "birthday": {
+                    "date": "2021-09-14",
+                    "sha": "ab33b677414ec8a0699575fd1efa23a830173638",
+                    "shallow": false
+                }
+            }
+        },
+        "codebase": {
+            "id": "codebase",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "built": {
+                    "migrations": 31,
+                    "models": 9,
+                    "filament": 12,
+                    "livewire": 6,
+                    "jobs": 7,
+                    "notifications": 5
+                },
+                "removed": {
+                    "controllers": 2
+                },
+                "files": {
+                    "start": 612,
+                    "end": 788,
+                    "added": 203,
+                    "removed": 27
+                },
+                "tests": {
+                    "start": 388,
+                    "end": 571,
+                    "files": {
+                        "start": 74,
+                        "end": 119
+                    }
+                },
+                "todos": {
+                    "start": 46,
+                    "end": 21,
+                    "files": 14,
+                    "oldest": {
+                        "date": "2021-11-03",
+                        "file": "app/Services/Billing/InvoiceExporter.php",
+                        "line": 88,
+                        "text": "// TODO: handle partial refunds",
+                        "author": "Tom Novak"
+                    }
+                },
+                "skeleton": {
+                    "start": "laravel-11",
+                    "end": "laravel-11"
+                },
+                "startCommit": "f6956d6045f9505ea7b4760c0ecdca2f92aaed47",
+                "endCommit": "3fcbd0b05f4e219823ddc408d4692d3c4b0060ac"
+            }
+        },
+        "dependencies": {
+            "id": "dependencies",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "laravel": {
+                    "start": "12.44.0",
+                    "end": "13.5.2",
+                    "updates": 11,
+                    "majorUpgrades": [
+                        {
+                            "from": 12,
+                            "to": 13,
+                            "fromVersion": "12.53.0",
+                            "toVersion": "13.0.0",
+                            "date": "2026-03-24"
+                        }
+                    ]
+                },
+                "php": {
+                    "constraint": "^8.3",
+                    "platform": null
+                },
+                "composer": {
+                    "lockFound": true,
+                    "updates": 38,
+                    "packages": {
+                        "start": 131,
+                        "end": 142
+                    },
+                    "direct": {
+                        "start": 17,
+                        "end": 20
+                    },
+                    "added": [
+                        {
+                            "package": "spatie/laravel-backup",
+                            "dev": false,
+                            "date": "2026-02-11"
+                        },
+                        {
+                            "package": "owen-it/laravel-auditing",
+                            "dev": false,
+                            "date": "2026-05-06"
+                        },
+                        {
+                            "package": "laravel/pulse",
+                            "dev": false,
+                            "date": "2026-07-21"
+                        }
+                    ],
+                    "removed": [
+                        {
+                            "package": "laravel/ui",
+                            "dev": false,
+                            "date": "2026-03-24"
+                        }
+                    ],
+                    "majorUpgrades": [
+                        {
+                            "package": "laravel/framework",
+                            "from": "12.53.0",
+                            "to": "13.0.0",
+                            "date": "2026-03-24"
+                        },
+                        {
+                            "package": "filament/filament",
+                            "from": "3.3.14",
+                            "to": "4.0.0",
+                            "date": "2026-06-10"
+                        }
+                    ]
+                },
+                "npm": {
+                    "lockFound": true,
+                    "updates": 26,
+                    "packages": {
+                        "start": 412,
+                        "end": 388
+                    },
+                    "direct": {
+                        "start": 11,
+                        "end": 10
+                    },
+                    "added": [],
+                    "removed": [],
+                    "majorUpgrades": [
+                        {
+                            "package": "tailwindcss",
+                            "from": "3.4.17",
+                            "to": "4.1.0",
+                            "date": "2026-04-08"
+                        }
+                    ]
+                }
+            }
+        },
+        "composer-security": {
+            "id": "composer-security",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "lockFound": true,
+                "checked": true,
+                "source": "packagist",
+                "checkedAt": "2026-12-18T09:00:00+00:00",
+                "fromCache": false,
+                "packages": 142,
+                "unknown": [],
+                "unchecked": 0,
+                "exposures": [
+                    {
+                        "package": "laravel/framework",
+                        "advisory": {
+                            "id": "DEMO-2026-0101",
+                            "package": "laravel/framework",
+                            "title": "Demo advisory: signed URL check skipped for some routes",
+                            "published": "2026-02-03",
+                            "severity": "medium",
+                            "cve": null,
+                            "ghsa": null,
+                            "link": "https://example.com/advisories/DEMO-2026-0101",
+                            "affected": "<12.49.1",
+                            "versions": [],
+                            "malicious": false
+                        },
+                        "versions": [
+                            "12.49.1"
+                        ],
+                        "start": "2026-02-03",
+                        "startedBefore": false,
+                        "end": "2026-02-05",
+                        "endSha": "b8d4a2abc6b5004095d3033a3f47d3d11726ff74",
+                        "endedBy": "update",
+                        "endVersion": "12.49.1",
+                        "status": "patched",
+                        "daysToPatch": 2,
+                        "daysAhead": null,
+                        "daysOpen": null,
+                        "current": "12.49.1",
+                        "fixedIn": null
+                    },
+                    {
+                        "package": "laravel/framework",
+                        "advisory": {
+                            "id": "DEMO-2026-0102",
+                            "package": "laravel/framework",
+                            "title": "Demo advisory: validation bypass in nested arrays",
+                            "published": "2026-04-15",
+                            "severity": "high",
+                            "cve": null,
+                            "ghsa": null,
+                            "link": "https://example.com/advisories/DEMO-2026-0102",
+                            "affected": "<13.2.1",
+                            "versions": [],
+                            "malicious": false
+                        },
+                        "versions": [
+                            "13.2.1"
+                        ],
+                        "start": "2026-04-15",
+                        "startedBefore": false,
+                        "end": "2026-04-16",
+                        "endSha": "cfefb74962beb8682a1ac48c1f481187b49e291d",
+                        "endedBy": "update",
+                        "endVersion": "13.2.1",
+                        "status": "patched",
+                        "daysToPatch": 1,
+                        "daysAhead": null,
+                        "daysOpen": null,
+                        "current": "13.2.1",
+                        "fixedIn": null
+                    },
+                    {
+                        "package": "livewire/livewire",
+                        "advisory": {
+                            "id": "DEMO-2026-0103",
+                            "package": "livewire/livewire",
+                            "title": "Demo advisory: property update without authorization",
+                            "published": "2026-05-27",
+                            "severity": "high",
+                            "cve": null,
+                            "ghsa": null,
+                            "link": "https://example.com/advisories/DEMO-2026-0103",
+                            "affected": "<3.6.4",
+                            "versions": [],
+                            "malicious": false
+                        },
+                        "versions": [
+                            "3.6.4"
+                        ],
+                        "start": "2026-05-27",
+                        "startedBefore": false,
+                        "end": "2026-05-30",
+                        "endSha": "472da76e545881c360f126ad457df6bbd7016620",
+                        "endedBy": "update",
+                        "endVersion": "3.6.4",
+                        "status": "patched",
+                        "daysToPatch": 3,
+                        "daysAhead": null,
+                        "daysOpen": null,
+                        "current": "3.6.4",
+                        "fixedIn": null
+                    },
+                    {
+                        "package": "guzzlehttp/guzzle",
+                        "advisory": {
+                            "id": "DEMO-2026-0104",
+                            "package": "guzzlehttp/guzzle",
+                            "title": "Demo advisory: cookie sent to the wrong host",
+                            "published": "2026-07-09",
+                            "severity": "medium",
+                            "cve": null,
+                            "ghsa": null,
+                            "link": "https://example.com/advisories/DEMO-2026-0104",
+                            "affected": "<7.10.1",
+                            "versions": [],
+                            "malicious": false
+                        },
+                        "versions": [
+                            "7.10.1"
+                        ],
+                        "start": "2026-07-09",
+                        "startedBefore": false,
+                        "end": "2026-07-13",
+                        "endSha": "2716b76f8df63ea3a56d84b7849d5e1221d42354",
+                        "endedBy": "update",
+                        "endVersion": "7.10.1",
+                        "status": "patched",
+                        "daysToPatch": 4,
+                        "daysAhead": null,
+                        "daysOpen": null,
+                        "current": "7.10.1",
+                        "fixedIn": null
+                    },
+                    {
+                        "package": "league/flysystem",
+                        "advisory": {
+                            "id": "DEMO-2026-0105",
+                            "package": "league/flysystem",
+                            "title": "Demo advisory: path traversal on Windows",
+                            "published": "2026-09-22",
+                            "severity": "medium",
+                            "cve": null,
+                            "ghsa": null,
+                            "link": "https://example.com/advisories/DEMO-2026-0105",
+                            "affected": "<3.30.1",
+                            "versions": [],
+                            "malicious": false
+                        },
+                        "versions": [
+                            "3.30.1"
+                        ],
+                        "start": "2026-09-22",
+                        "startedBefore": false,
+                        "end": "2026-09-24",
+                        "endSha": "cd9b208a56fc94fc18a890e37d48b34263107d24",
+                        "endedBy": "update",
+                        "endVersion": "3.30.1",
+                        "status": "patched",
+                        "daysToPatch": 2,
+                        "daysAhead": null,
+                        "daysOpen": null,
+                        "current": "3.30.1",
+                        "fixedIn": null
+                    },
+                    {
+                        "package": "symfony/http-foundation",
+                        "advisory": {
+                            "id": "DEMO-2026-0106",
+                            "package": "symfony/http-foundation",
+                            "title": "Demo advisory: trusted proxy header spoofing",
+                            "published": "2026-10-30",
+                            "severity": "high",
+                            "cve": null,
+                            "ghsa": null,
+                            "link": "https://example.com/advisories/DEMO-2026-0106",
+                            "affected": "<7.3.5",
+                            "versions": [],
+                            "malicious": false
+                        },
+                        "versions": [
+                            "7.3.5"
+                        ],
+                        "start": "2026-01-01",
+                        "startedBefore": true,
+                        "end": "2026-09-30",
+                        "endSha": "5b189b09a680851071b6388586dc173d6efe28a1",
+                        "endedBy": "update",
+                        "endVersion": "7.3.5",
+                        "status": "patched-before",
+                        "daysToPatch": null,
+                        "daysAhead": 30,
+                        "daysOpen": null,
+                        "current": "7.3.5",
+                        "fixedIn": null
+                    },
+                    {
+                        "package": "laravel/framework",
+                        "advisory": {
+                            "id": "DEMO-2026-0107",
+                            "package": "laravel/framework",
+                            "title": "Demo advisory: mass assignment through JSON column paths",
+                            "published": "2026-12-09",
+                            "severity": "high",
+                            "cve": null,
+                            "ghsa": null,
+                            "link": "https://example.com/advisories/DEMO-2026-0107",
+                            "affected": "<13.5.3",
+                            "versions": [],
+                            "malicious": false
+                        },
+                        "versions": [
+                            "13.5.2"
+                        ],
+                        "start": "2026-12-09",
+                        "startedBefore": false,
+                        "end": null,
+                        "endSha": null,
+                        "endedBy": null,
+                        "endVersion": null,
+                        "status": "open",
+                        "daysToPatch": null,
+                        "daysAhead": null,
+                        "daysOpen": 9,
+                        "current": "13.5.2",
+                        "fixedIn": "13.5.3"
+                    },
+                    {
+                        "package": "league/commonmark",
+                        "advisory": {
+                            "id": "DEMO-2026-0108",
+                            "package": "league/commonmark",
+                            "title": "Demo advisory: slow parsing of nested emphasis",
+                            "published": "2026-12-02",
+                            "severity": "medium",
+                            "cve": null,
+                            "ghsa": null,
+                            "link": "https://example.com/advisories/DEMO-2026-0108",
+                            "affected": "<2.7.1",
+                            "versions": [],
+                            "malicious": false
+                        },
+                        "versions": [
+                            "2.7.0"
+                        ],
+                        "start": "2026-12-02",
+                        "startedBefore": false,
+                        "end": null,
+                        "endSha": null,
+                        "endedBy": null,
+                        "endVersion": null,
+                        "status": "open",
+                        "daysToPatch": null,
+                        "daysAhead": null,
+                        "daysOpen": 16,
+                        "current": "2.7.0",
+                        "fixedIn": "2.7.1"
+                    }
+                ],
+                "summary": {
+                    "patched": 6,
+                    "patchedBefore": 1,
+                    "open": 2,
+                    "medianDaysToPatch": 2,
+                    "fastPatches": 5,
+                    "severity": {
+                        "patched": {
+                            "high": 3,
+                            "medium": 3
+                        },
+                        "open": {
+                            "high": 1,
+                            "medium": 1
+                        }
+                    }
+                },
+                "signals": []
+            }
+        },
+        "npm-security": {
+            "id": "npm-security",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "lockFound": true,
+                "checked": true,
+                "source": "osv",
+                "checkedAt": "2026-12-18T09:00:00+00:00",
+                "fromCache": false,
+                "versions": 1188,
+                "unchecked": 0,
+                "exposures": [
+                    {
+                        "package": "axios",
+                        "advisory": {
+                            "id": "DEMO-2026-0201",
+                            "package": "axios",
+                            "title": "Demo advisory: request smuggling through proxy settings",
+                            "published": "2026-03-11",
+                            "severity": "medium",
+                            "cve": null,
+                            "ghsa": null,
+                            "link": "https://example.com/advisories/DEMO-2026-0201",
+                            "affected": "<1.9.2",
+                            "versions": [],
+                            "malicious": false
+                        },
+                        "versions": [
+                            "1.9.2"
+                        ],
+                        "start": "2026-03-11",
+                        "startedBefore": false,
+                        "end": "2026-03-16",
+                        "endSha": "b86557b83da922f2ff584ca7d9bf9c7ea99e5960",
+                        "endedBy": "update",
+                        "endVersion": "1.9.2",
+                        "status": "patched",
+                        "daysToPatch": 5,
+                        "daysAhead": null,
+                        "daysOpen": null,
+                        "current": "1.9.2",
+                        "fixedIn": null
+                    },
+                    {
+                        "package": "vite",
+                        "advisory": {
+                            "id": "DEMO-2026-0202",
+                            "package": "vite",
+                            "title": "Demo advisory: dev server file read",
+                            "published": "2026-06-18",
+                            "severity": "medium",
+                            "cve": null,
+                            "ghsa": null,
+                            "link": "https://example.com/advisories/DEMO-2026-0202",
+                            "affected": "<6.3.6",
+                            "versions": [],
+                            "malicious": false
+                        },
+                        "versions": [
+                            "6.3.6"
+                        ],
+                        "start": "2026-06-18",
+                        "startedBefore": false,
+                        "end": "2026-06-20",
+                        "endSha": "274cc3e03781cee5437cd0fc577f64a8c51dbb28",
+                        "endedBy": "update",
+                        "endVersion": "6.3.6",
+                        "status": "patched",
+                        "daysToPatch": 2,
+                        "daysAhead": null,
+                        "daysOpen": null,
+                        "current": "6.3.6",
+                        "fixedIn": null
+                    }
+                ],
+                "malicious": [],
+                "summary": {
+                    "patched": 2,
+                    "patchedBefore": 0,
+                    "open": 0,
+                    "medianDaysToPatch": 3,
+                    "fastPatches": 2,
+                    "severity": {
+                        "patched": {
+                            "medium": 2
+                        },
+                        "open": []
+                    },
+                    "malicious": 0
+                },
+                "signals": []
+            }
+        },
+        "support": {
+            "id": "support",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "laravel": {
+                    "version": "13.5.2",
+                    "major": 13,
+                    "status": "known",
+                    "securityUntil": "2028-03-17",
+                    "bugFixesUntil": "2027-09-17",
+                    "supported": true,
+                    "unsupportedDays": 0,
+                    "unsupported": []
+                },
+                "php": {
+                    "version": "8.4",
+                    "source": "platform",
+                    "status": "known",
+                    "securityUntil": "2028-12-31",
+                    "activeUntil": "2026-12-31",
+                    "supported": true,
+                    "unsupportedDays": 0,
+                    "unsupported": []
+                },
+                "next": {
+                    "subject": "laravel",
+                    "version": "13",
+                    "date": "2028-03-17",
+                    "days": 455
+                },
+                "verifiedAt": "2026-12-15"
+            }
+        },
+        "secrets": {
+            "id": "secrets",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "complete": true,
+                "commits": 809,
+                "files": 788,
+                "ignored": 0,
+                "findings": [],
+                "summary": {
+                    "found": 0,
+                    "inHead": 0,
+                    "historyOnly": 0
+                }
+            }
+        },
+        "code-security": {
+            "id": "code-security",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "complete": true,
+                "start": "f6956d6045f9505ea7b4760c0ecdca2f92aaed47",
+                "end": "3fcbd0b05f4e219823ddc408d4692d3c4b0060ac",
+                "files": {
+                    "start": 540,
+                    "end": 702
+                },
+                "fixed": [
+                    {
+                        "check": "sql-injection-raw",
+                        "file": "app/Http/Controllers/ReportController.php",
+                        "line": 57,
+                        "message": "orderByRaw() builds SQL from a variable instead of using bindings.",
+                        "fingerprint": "c7c1cb547f56994a"
+                    },
+                    {
+                        "check": "mass-assignment-request-all",
+                        "file": "app/Http/Controllers/AppointmentController.php",
+                        "line": 112,
+                        "message": "Appointment::create($request->all()) fills every field from the request.",
+                        "fingerprint": "b6c2de8873304cdf"
+                    }
+                ],
+                "open": [
+                    {
+                        "check": "blade-unescaped-output",
+                        "file": "resources/views/patients/show.blade.php",
+                        "line": 18,
+                        "message": "{!! $patient->clinical_notes !!} prints without escaping.",
+                        "fingerprint": "38e555753d769cb2",
+                        "new": true,
+                        "commit": "493b41453694fd3beb31930b71ee46cc4db575b7",
+                        "date": "2026-10-14",
+                        "author": "Leo Garcia",
+                        "agents": [
+                            "Cursor"
+                        ]
+                    }
+                ],
+                "suppressed": 1,
+                "summary": {
+                    "fixed": 2,
+                    "new": 1,
+                    "open": 1,
+                    "fixedByCheck": {
+                        "sql-injection-raw": 1,
+                        "mass-assignment-request-all": 1
+                    },
+                    "openByCheck": {
+                        "blade-unescaped-output": 1
+                    },
+                    "aiOpen": 1
+                },
+                "commits": {
+                    "count": 9,
+                    "advisories": 3,
+                    "list": [
+                        {
+                            "sha": "177e9a161da825dbc9287f5d138f9debbdee7c85",
+                            "date": "2026-04-16",
+                            "subject": "Update laravel/framework for the validation advisory"
+                        }
+                    ]
+                },
+                "securityCode": {
+                    "policies": {
+                        "start": 3,
+                        "end": 8
+                    },
+                    "rateLimiters": {
+                        "start": 1,
+                        "end": 3
+                    },
+                    "throttle": {
+                        "start": 2,
+                        "end": 5
+                    },
+                    "signed": {
+                        "start": 0,
+                        "end": 2
+                    },
+                    "gates": {
+                        "start": 1,
+                        "end": 1
+                    }
+                }
+            }
+        },
+        "crypto": {
+            "id": "crypto",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "revision": "3fcbd0b05f4e219823ddc408d4692d3c4b0060ac",
+                "categories": {
+                    "symmetric": {
+                        "status": "ready",
+                        "cipher": "AES-256-CBC",
+                        "source": "config/app.php",
+                        "aes256": true,
+                        "places": []
+                    },
+                    "passwords": {
+                        "status": "ready",
+                        "driver": "argon2id",
+                        "source": "config/hashing.php"
+                    },
+                    "signatures": {
+                        "status": "to-migrate",
+                        "packages": [
+                            {
+                                "package": "laravel/passport",
+                                "name": "Passport",
+                                "uses": "RSA",
+                                "short": "RSA"
+                            }
+                        ],
+                        "jwtAlgorithm": null,
+                        "places": []
+                    },
+                    "transport": {
+                        "status": "ready",
+                        "openssl": "3.5.4",
+                        "curl": "3.5.4",
+                        "curlLibrary": "OpenSSL/3.5.4",
+                        "needed": "3.5.0"
+                    },
+                    "legacy": {
+                        "status": "ready",
+                        "places": []
+                    }
+                },
+                "suppressed": 0,
+                "deprecatedAfter": 2030,
+                "disallowedAfter": 2035,
+                "references": [],
+                "verifiedAt": "2026-12-15"
+            }
+        },
+        "sensitive-data": {
+            "id": "sensitive-data",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "revision": "3fcbd0b05f4e219823ddc408d4692d3c4b0060ac",
+                "start": "f6956d6045f9505ea7b4760c0ecdca2f92aaed47",
+                "fields": [
+                    {
+                        "table": "patients",
+                        "column": "diagnosis",
+                        "category": "health",
+                        "type": "text",
+                        "migration": "database/migrations/2022_03_01_000000_create_patients_table.php",
+                        "line": 18,
+                        "model": "App\\Models\\Patient",
+                        "modelFile": "app/Models/Patient.php",
+                        "cast": "encrypted",
+                        "status": "encrypted",
+                        "hidden": true,
+                        "assignable": true,
+                        "logged": [],
+                        "massAssigned": [],
+                        "new": false,
+                        "encryptedThisPeriod": true
+                    },
+                    {
+                        "table": "patients",
+                        "column": "insurance_number",
+                        "category": "identifier",
+                        "type": "text",
+                        "migration": "database/migrations/2022_03_01_000000_create_patients_table.php",
+                        "line": 16,
+                        "model": "App\\Models\\Patient",
+                        "modelFile": "app/Models/Patient.php",
+                        "cast": "encrypted",
+                        "status": "encrypted",
+                        "hidden": true,
+                        "assignable": true,
+                        "logged": [],
+                        "massAssigned": [],
+                        "new": false,
+                        "encryptedThisPeriod": false
+                    },
+                    {
+                        "table": "patients",
+                        "column": "clinical_notes",
+                        "category": "health",
+                        "type": "text",
+                        "migration": "database/migrations/2026_10_02_000000_add_clinical_notes_to_patients.php",
+                        "line": 14,
+                        "model": "App\\Models\\Patient",
+                        "modelFile": "app/Models/Patient.php",
+                        "cast": null,
+                        "status": "plaintext",
+                        "hidden": false,
+                        "assignable": true,
+                        "logged": [
+                            {
+                                "file": "app/Http/Controllers/PatientController.php",
+                                "line": 42
+                            }
+                        ],
+                        "massAssigned": [],
+                        "new": true,
+                        "encryptedThisPeriod": false
+                    },
+                    {
+                        "table": "lab_results",
+                        "column": "result",
+                        "category": "health",
+                        "type": "text",
+                        "migration": "database/migrations/2026_02_09_000000_create_lab_results_table.php",
+                        "line": 15,
+                        "model": "App\\Models\\LabResult",
+                        "modelFile": "app/Models/LabResult.php",
+                        "cast": "encrypted",
+                        "status": "encrypted",
+                        "hidden": true,
+                        "assignable": false,
+                        "logged": [],
+                        "massAssigned": [],
+                        "new": true,
+                        "encryptedThisPeriod": true
+                    }
+                ],
+                "dropped": [],
+                "tables": 23,
+                "models": 9,
+                "signals": {
+                    "start": [],
+                    "end": {
+                        "backup-encryption": "config/backup.php: BACKUP_ARCHIVE_PASSWORD",
+                        "audit-log": "composer.lock: owen-it/laravel-auditing",
+                        "data-export": "app/Actions/ExportPatientData.php"
+                    }
+                },
+                "shipped": [
+                    "backup-encryption",
+                    "audit-log",
+                    "data-export"
+                ],
+                "summary": {
+                    "fields": 4,
+                    "protected": 3,
+                    "encrypted": 3,
+                    "hashed": 0,
+                    "plaintext": 1,
+                    "noModel": 0,
+                    "logged": 1,
+                    "encryptedThisPeriod": 2,
+                    "dropped": 0,
+                    "categories": [
+                        "health",
+                        "identifier"
+                    ]
+                },
+                "categoryNames": {
+                    "health": "Health",
+                    "identifier": "National identifiers"
+                },
+                "showCategories": false,
+                "verifiedAt": "2026-12-15"
+            }
+        },
+        "db-encryption": {
+            "id": "db-encryption",
+            "status": "ok",
+            "durationMs": 0,
+            "error": null,
+            "notes": [],
+            "data": {
+                "database": {
+                    "read": true,
+                    "reason": null,
+                    "driver": "pgsql"
+                },
+                "coverage": [
+                    {
+                        "table": "patients",
+                        "column": "diagnosis",
+                        "category": "health",
+                        "status": "encrypted",
+                        "cast": "encrypted",
+                        "source": "migration",
+                        "rows": 4812,
+                        "encrypted": 4800,
+                        "plaintext": 12,
+                        "share": 0.9975
+                    },
+                    {
+                        "table": "patients",
+                        "column": "insurance_number",
+                        "category": "identifier",
+                        "status": "encrypted",
+                        "cast": "encrypted",
+                        "source": "migration",
+                        "rows": 4812,
+                        "encrypted": 4812,
+                        "plaintext": 0,
+                        "share": 1.0
+                    },
+                    {
+                        "table": "patients",
+                        "column": "clinical_notes",
+                        "category": "health",
+                        "status": "plaintext",
+                        "cast": null,
+                        "source": "migration",
+                        "rows": 3977,
+                        "encrypted": 0,
+                        "plaintext": 3977,
+                        "share": 0.0
+                    },
+                    {
+                        "table": "lab_results",
+                        "column": "result",
+                        "category": "health",
+                        "status": "encrypted",
+                        "cast": "encrypted",
+                        "source": "migration",
+                        "rows": 19340,
+                        "encrypted": 19340,
+                        "plaintext": 0,
+                        "share": 1.0
+                    }
+                ],
+                "summary": {
+                    "columns": 4,
+                    "encryptedColumns": 3,
+                    "rows": 28964,
+                    "encryptedRows": 28952,
+                    "plaintextRows": 12,
+                    "share": 0.9996,
+                    "extraColumns": 0
+                },
+                "transport": {
+                    "status": "ready",
+                    "where": "local",
+                    "tls": null,
+                    "driver": "pgsql"
+                },
+                "backups": {
+                    "status": "ready",
+                    "reason": "encrypted"
+                },
+                "integrations": {
+                    "status": "ready",
+                    "hosts": [],
+                    "probed": null
+                },
+                "probe": null,
+                "matrix": {
+                    "health": {
+                        "rest": {
+                            "status": "to-migrate",
+                            "reason": "plaintext-column"
+                        },
+                        "transport": "ready",
+                        "backups": "ready",
+                        "integrations": "ready",
+                        "signatures": "to-migrate"
+                    },
+                    "identifier": {
+                        "rest": {
+                            "status": "ready",
+                            "reason": "aes-256"
+                        },
+                        "transport": "ready",
+                        "backups": "ready",
+                        "integrations": "ready",
+                        "signatures": "to-migrate"
+                    }
+                },
+                "categoryNames": {
+                    "health": "Health",
+                    "identifier": "National identifiers"
+                },
+                "showCategories": false,
+                "retention": false
+            }
+        }
+    }
+}

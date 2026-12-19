@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="w-title">
+<title id="w-title">Acme Shop · 2026 so far Wrapped</title>
+<defs>
+<style>@font-face{font-family:'Wrapped Inter';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,…) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Wrapped Inter';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,…) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Wrapped Inter';font-style:normal;font-weight:900;src:url(data:font/woff2;base64,…) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+text{font-family:'Wrapped Inter', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}</style>
+<linearGradient id="w-bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#2a1f5e"/><stop offset="0.55" stop-color="#12132a"/><stop offset="1" stop-color="#3b1420"/></linearGradient>
+<radialGradient id="w-glow-a" cx="0.9" cy="0.05" r="0.7"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.32"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+<radialGradient id="w-glow-b" cx="0.05" cy="1" r="0.75"><stop offset="0" stop-color="#ff6b4a" stop-opacity="0.22"/><stop offset="1" stop-color="#ff6b4a" stop-opacity="0"/></radialGradient>
+<linearGradient id="w-accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6b4a"/><stop offset="1" stop-color="#ffb36b"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#w-bg)"/>
+<rect width="1200" height="630" fill="url(#w-glow-a)"/>
+<rect width="1200" height="630" fill="url(#w-glow-b)"/>
+<rect x="64" y="548.73" width="18.7" height="18.7" rx="5.61" fill="url(#w-accent)"/>
+<text x="92.6" y="566" font-size="22" font-weight="700" fill="#f4f4f8">Laravel Wrapped</text>
+<text x="1136" y="566" font-size="22" font-weight="400" fill="#a9abc4" text-anchor="end">github.com/jtargosz/laravel-wrapped</text>
+<text x="64" y="244.77" font-size="84" font-weight="900" fill="#f4f4f8" letter-spacing="-1.68">Acme Shop</text>
+<text x="64" y="326.97" font-size="67.2" font-weight="900" fill="url(#w-accent)" letter-spacing="-1.34">2026 so far Wrapped</text>
+<text x="64" y="384.76" font-size="30" font-weight="400" fill="#a9abc4">1 Jan – 15 Dec 2026</text>
+</svg>

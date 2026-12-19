@@ -1,0 +1,172 @@
+
+   Acme Shop · 2026 so far Wrapped   
+  1 Jan – 15 Dec 2026
+
+  ● Commits
+    220 commits on 151 days.
+    3 people committed.
+    March 2026 was the busiest month.
+
+  ● Your rhythm
+    Most commits landed on Tuesdays around 14:00.
+    9 commits after midnight.
+    24 commits on weekends.
+
+         0     6     12    18   23
+    Mon           ▒              
+    Tue                █         
+    Wed                        ▒░
+    Thu                          
+    Fri   ░                      
+    Sat             ░            
+    Sun                 ░        
+
+  ● Longest streak
+    14 days in a row, 2 Mar – 15 Mar 2026.
+    The longest break was 23 days, 1 Aug – 23 Aug 2026.
+
+  ● Lines of code
+    48,210 added and 12,004 deleted.
+    The biggest commit, "PRIVATE-SUBJECT rewrite for client X", changed 3,200 lines.
+    Lock files and build output are left out.
+
+  ● Hotspot
+    app/Http/Controllers/CheckoutController.php changed in 48 commits.
+
+  ● Project birthday
+    The first commit was made on 2 Apr 2019, 7 years ago.
+
+  ● AI pair programming
+    38% of commits had an AI agent as author or co-author.
+    Claude Code: 60 commits
+    Cursor: 24 commits
+
+  ● Bots
+    Bots made 21 commits.
+    19 were dependency updates.
+
+  ● Laravel
+    Upgraded from Laravel 12 to 13 on 20 Mar 2026.
+    From 12.40.0 to 13.46.0.
+
+  ● Major upgrades
+    tailwindcss 3.4.17 → 4.0.0
+
+  ● Packages
+    1 package added: laravel/pulse.
+    1 package removed: laravel/ui.
+
+  ● What you built
+    12 migrations
+    5 models
+    3 Livewire components
+    4 Filament classes
+    9 test files
+
+  ● Tests
+    From 140 to 212 tests: 72 more.
+
+  ● TODOs
+    From 30 to 18 TODOs: 12 cleared.
+    The oldest one is 6 years old.
+    The oldest: app/PRIVATE-FILE.php line 12, from 2 Apr 2020.
+
+  ● Vulnerabilities patched
+    6 known vulnerabilities in Composer packages were patched by updates.
+    Median time to patch: 3 days after publication.
+    1 was patched before it was even published.
+    Severity: 1 high, 5 medium.
+
+  ● Supply chain
+    1,240 npm versions checked on OSV.dev, 0 malicious.
+    Official registries only.
+
+  ● Security support
+    Security fixes for Laravel 13 end in 458 days, on 17 Mar 2028.
+    PHP 8.4 gets security fixes until 31 Dec 2028.
+    On a supported Laravel all period.
+
+  ● Secrets in Git
+    No API keys, private keys or .env files in 220 commits and 402 files at HEAD.
+    Keys of 11 services checked, from AWS to npm.
+
+  ● Found and fixed
+    1 SQL injection risk fixed
+
+  ● Security work
+    4 commits about security.
+    2 CVEs or GHSAs mentioned.
+    3 new policies.
+    1 new rate limiter.
+
+  ● Quantum readiness
+    Symmetric: AES-256 ready
+    Passwords: bcrypt ready
+    Signatures: Passport RSA to migrate
+    TLS on this machine: hybrid ML-KEM ready
+    Legacy ciphers: none
+    Inventory based on names and code, not a GDPR, EHDS or HIPAA audit.
+
+  ● Privacy shipped
+    Added an audit log.
+
+  ● Badges
+    Test Guardian: 72 new tests.
+    TODO Slayer: 12 TODOs cleared.
+    Streak Runner: 14 days in a row.
+
+  ● That was 2026 so far
+    Made with Laravel Wrapped
+
+   Only for you   
+  Not on cards or in --public output.
+
+  ● People
+    PRIVATE-Ada: 150 commits
+    Bob Builder: 60 commits
+    Cy: 10 commits
+
+  ● Code risks
+    1 code risk is open; 1 came in this period.
+    resources/views/PRIVATE-open.blade.php:4 · {!! $request->name !!} prints without escaping. · added 3 Nov 2026 by PRIVATE-Ada with Cursor
+
+  ● Cryptography in the code
+    app.cipher is AES-256-CBC (config/app.php).
+    hashing.driver is bcrypt (Laravel's default).
+    laravel/passport uses RSA.
+    app/PRIVATE-Signer.php:9 · openssl_sign() signs with RSA or ECDSA.
+    This machine: PHP OpenSSL 3.5.9, curl OpenSSL/3.5.10; hybrid ML-KEM needs OpenSSL 3.5.0 or later.
+    NIST IR 8547: RSA, ECDSA, EdDSA and DH are deprecated after 2030 and disallowed after 2035.
+    Inventory based on names and code, not a GDPR, EHDS or HIPAA audit.
+
+  ● Sensitive data
+    0 of 1 sensitive fields are encrypted or hashed in their models.
+    patients.PRIVATE_diagnosis (Health): plaintext, logged in app/Http/Controllers/PRIVATE-PatientController.php:42, not in $hidden
+    Inventory based on names and code, not a GDPR, EHDS or HIPAA audit.
+
+  ● Encryption in the database
+    patients.PRIVATE_diagnosis: no encrypted cast, 1,000 rows with a value
+
+  ● Harvest now, decrypt later
+    Would this data stay safe if it were recorded today and decrypted by a quantum computer later?
+    Health: at rest to migrate · to the database ready · backups unknown · integrations ready · signatures to migrate
+    Inventory based on names and code, not a GDPR, EHDS or HIPAA audit.
+
+  ● Open vulnerabilities
+    1 known vulnerability is still in the lock files.
+    acme/PRIVATE-pkg 1.2.0: PRIVATE-ADVISORY PKSA-PRIVATE-1 (critical, published 1 Dec 2026)
+
+  ● Supply chain review
+    The Composer plugin acme/PRIVATE-plugin was allowed on 4 May 2026.
+    acme/PRIVATE-vcs comes from git without a dist archive, so it is built from the repository.
+
+  ● What to do next
+    Update acme/PRIVATE-pkg to 1.2.1 or later: composer update acme/PRIVATE-pkg --with-dependencies
+    Then check with: composer audit
+    1 XSS risk in Blade: Print the value with {{ }}, which escapes it.
+    A finding that is safe in a way the check cannot see: add // wrapped-ignore <check>: <why> on its line.
+    Add to the post-quantum migration inventory: Passport (RSA), 1 RSA or elliptic-curve call in code. Keep tokens short-lived (for Passport, Passport::tokensExpireIn()) and check that these libraries support ML-DSA (FIPS 204) before 2030.
+    Add the encrypted cast to patients.PRIVATE_diagnosis. The column must be TEXT or larger, existing rows must be encrypted in batches after a backup, and encrypted values can no longer be searched or sorted in SQL. Plan it with the team and never run it straight on production.
+    Stop writing patients.PRIVATE_diagnosis to the log (app/Http/Controllers/PRIVATE-PatientController.php:42): log the record id, or mask the value.
+    Add PRIVATE_diagnosis to $hidden in Patient, so toArray() and JSON responses leave them out.
+    Data you do not keep cannot be decrypted later: delete what is no longer needed, for example with Prunable models and php artisan model:prune.

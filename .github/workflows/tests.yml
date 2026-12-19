@@ -1,0 +1,133 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  tests:
+    name: L${{ matrix.laravel }} PHP ${{ matrix.php }} ${{ matrix.os }} ${{ matrix.stability }}
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.experimental }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { laravel: "10.*", testbench: "8.*", php: "8.1", os: ubuntu-latest, stability: prefer-stable, experimental: false }
+          - { laravel: "10.*", testbench: "8.*", php: "8.3", os: ubuntu-latest, stability: prefer-stable, experimental: false }
+          - { laravel: "10.*", testbench: "8.*", php: "8.1", os: ubuntu-latest, stability: prefer-lowest, experimental: false }
+          - { laravel: "11.*", testbench: "9.*", php: "8.2", os: ubuntu-latest, stability: prefer-stable, experimental: false }
+          - { laravel: "11.*", testbench: "9.*", php: "8.4", os: ubuntu-latest, stability: prefer-stable, experimental: false }
+          - { laravel: "11.*", testbench: "9.*", php: "8.2", os: ubuntu-latest, stability: prefer-lowest, experimental: false }
+          - { laravel: "12.*", testbench: "10.*", php: "8.2", os: ubuntu-latest, stability: prefer-stable, experimental: false }
+          - { laravel: "12.*", testbench: "10.*", php: "8.5", os: ubuntu-latest, stability: prefer-stable, experimental: false }
+          - { laravel: "12.*", testbench: "10.*", php: "8.2", os: ubuntu-latest, stability: prefer-lowest, experimental: false }
+          - { laravel: "13.*", testbench: "11.*", php: "8.3", os: ubuntu-latest, stability: prefer-stable, experimental: false }
+          - { laravel: "13.*", testbench: "11.*", php: "8.6", os: ubuntu-latest, stability: prefer-stable, experimental: false }
+          - { laravel: "13.*", testbench: "11.*", php: "8.3", os: ubuntu-latest, stability: prefer-lowest, experimental: false }
+          - { laravel: "13.*", testbench: "11.*", php: "8.4", os: windows-latest, stability: prefer-stable, experimental: false }
+          - { laravel: "dev-master", testbench: "dev-master", php: "8.6", os: ubuntu-latest, stability: prefer-stable, experimental: true }
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: mbstring, pdo_sqlite, fileinfo, zip
+          coverage: none
+
+      - name: Pin Laravel and Testbench
+        run: >
+          composer require --dev --no-interaction --no-update
+          "laravel/framework:${{ matrix.laravel }}"
+          "orchestra/testbench:${{ matrix.testbench }}"
+
+      - name: Allow dev stability for the next Laravel
+        if: matrix.experimental
+        run: composer config minimum-stability dev
+
+      - name: Install dependencies
+        run: composer update --${{ matrix.stability }} --prefer-dist --no-interaction --no-progress -W
+
+      - name: Run tests
+        run: php vendor/phpunit/phpunit/phpunit
+
+  db:
+    name: MySQL 8.4 and PostgreSQL 17 (L13, PHP 8.4)
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_DATABASE: wrapped
+          MYSQL_USER: wrapped
+          MYSQL_PASSWORD: wrapped
+          MYSQL_ROOT_PASSWORD: wrapped-root
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -uwrapped -pwrapped"
+          --health-interval=5s --health-timeout=5s --health-retries=30
+      pgsql:
+        image: postgres:17
+        env:
+          POSTGRES_DB: wrapped
+          POSTGRES_USER: wrapped
+          POSTGRES_PASSWORD: wrapped
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U wrapped -d wrapped"
+          --health-interval=5s --health-timeout=5s --health-retries=30
+    env:
+      WRAPPED_TEST_MYSQL_HOST: 127.0.0.1
+      WRAPPED_TEST_MYSQL_DATABASE: wrapped
+      WRAPPED_TEST_MYSQL_USERNAME: wrapped
+      WRAPPED_TEST_MYSQL_PASSWORD: wrapped
+      WRAPPED_TEST_PGSQL_HOST: 127.0.0.1
+      WRAPPED_TEST_PGSQL_DATABASE: wrapped
+      WRAPPED_TEST_PGSQL_USERNAME: wrapped
+      WRAPPED_TEST_PGSQL_PASSWORD: wrapped
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.4"
+          extensions: mbstring, pdo_sqlite, pdo_mysql, pdo_pgsql, fileinfo, zip
+          coverage: none
+
+      - name: Pin Laravel and Testbench
+        run: composer require --dev --no-interaction --no-update "laravel/framework:13.*" "orchestra/testbench:11.*"
+
+      - name: Install dependencies
+        run: composer update --prefer-dist --no-interaction --no-progress -W
+
+      - name: Run database tests
+        run: php vendor/phpunit/phpunit/phpunit --group db
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.4"
+          coverage: none
+
+      - run: composer update --prefer-dist --no-interaction --no-progress
+      - run: vendor/bin/pint --test
+      - run: vendor/bin/phpstan analyse --memory-limit=-1 --no-progress
